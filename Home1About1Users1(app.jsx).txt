@@ -1,0 +1,36 @@
+import React from "react";
+import { Routes, Route, Link } from "react-router-dom";
+
+import Home1 from "./Home1";
+import About1 from "./About1";
+import Users1 from "./Users1";
+
+function App() {
+  return (
+    <div>
+      <h1>My React Router App</h1>
+
+      <nav style={{ marginBottom: "20px" }}>
+        <Link to="/" style={{ marginRight: "15px" }}>
+          Home1
+        </Link>
+
+        <Link to="/about" style={{ marginRight: "15px" }}>
+          About1
+        </Link>
+
+        <Link to="/users">
+          Users1
+        </Link>
+      </nav>
+
+      <Routes>
+        <Route path="/" element={<Home1 />} />
+        <Route path="/about" element={<About1 />} />
+        <Route path="/users" element={<Users1 />} />
+      </Routes>
+    </div>
+  );
+}
+
+export default App;
